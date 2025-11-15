@@ -1,0 +1,22 @@
+G, P public
+x secret
+
+generates x,G between 1 to P, large prime
+
+y = G^x mod P
+
+y secret
+
+gets msg, sgn strings
+
+converts every 256 chars into Hex
+
+# sign message leaks y in hex
+get first 256 bytes to get y
+
+# send in get flag to pass first if
+
+
+send customer number as msg 56002 to pass second if
+
+-> get flag :D
